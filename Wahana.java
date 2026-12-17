@@ -16,19 +16,19 @@ public class Wahana {
             if (u<3) {
                 tarif = 30000;
                 if(u >=2 && t >70) {
-                    tarif=10000;
+                    tarif +=10000;
                 }
             }
             else if (u < 7) {
                 tarif = 40000;
                 if(u >=4 & t >120) {
-                    tarif = 15000;
+                    tarif +=15000;
                 }
             }
             else if (u <10) {
                 tarif = 50000;
                 if (u >= 8 && t >150) {
-                    tarif = 20000;
+                    tarif +=20000;
                 }
             }
             else {
