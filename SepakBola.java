@@ -9,11 +9,11 @@ public class SepakBola {
     if(n % 2 ==0){
         System.out.println("target attacker");
         if (n >=50 && n<=100){
-            System.out.println("berhak dipilih menjadi capten team");
+            System.out.println("berhak dipilih menjadi captain team");
         }
     }
     else {
-        System.out.println("Defander");
+        System.out.println("Defender");
         if(n >90) {
             System.out.println("Playmaker");
         }
