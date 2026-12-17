@@ -24,7 +24,7 @@ public class CalonProgrammer {
             System.out.println("Gagal Interview");
         }
 
-        if(c>=60 && i=='A' || i=='B') {
+        if(c>=60 && (i=='A' || i=='B')) {
             System.out.println("Selamat Kamu Berhasil Menjadi Calon Programmer");
         }
         else{
